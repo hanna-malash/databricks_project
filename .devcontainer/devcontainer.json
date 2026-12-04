@@ -1,0 +1,6 @@
+{
+  "name": "Big Data – projekt zaliczeniowy (sprawdzanie repozytorium)",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "postCreateCommand": "python sprawdz_repo.py || true",
+  "customizations": { "vscode": { "extensions": ["ms-python.python", "ms-toolsai.jupyter"] } }
+}
