@@ -1,10 +1,10 @@
 # Dziennik pracy
 
-## Wzór wpisu po sesji
+Po każdej sesji pracy dopisz wpis (3–6 zdań): co zrobiłeś, co odkryłeś, jaki problem napotkałeś, co dalej.
+Nagłówek wpisu to data w formacie RRRR-MM-DD.
 
-- Data:
-- Uczestnik:
-- Co zrobiono:
-- Co odkryto:
-- Problem:
-- Następny krok:
+## 2026-12-01
+- Zrobiłem: …
+- Odkryłem: …
+- Problem / pytanie: …
+- Następny krok: …
